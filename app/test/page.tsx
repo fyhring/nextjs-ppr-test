@@ -2,7 +2,9 @@ import { Suspense } from "react";
 import HelloWorldComponent from "../components/HelloWorldComponent";
 import Skeleton from "../components/Skeleton";
 
-export default function Home() {
+export default async function Test() {
+  'use cache'; // Will opt out of PPR for this page..
+  
   return (
     <div className="my-8">
         <HelloWorldComponent />
